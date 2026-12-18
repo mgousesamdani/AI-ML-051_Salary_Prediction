@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Salary Predictor</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            min-height: 100vh;
+            color: white;
+            background: linear-gradient(135deg, #080c1c, #101b35, #07111e);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 35px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(0,255,255,0.25);
+            border-radius: 20px;
+            box-shadow: 0 0 35px rgba(0,255,255,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #00eaff;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #aab8d4;
+            margin-bottom: 30px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #c7d5ee;
+            font-size: 14px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            border-radius: 9px;
+            border: 1px solid #263a5b;
+            background: #101c32;
+            color: white;
+        }
+
+        .predict-btn {
+            width: 100%;
+            margin-top: 30px;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .predict-btn:hover {
+            box-shadow: 0 0 20px rgba(0,234,255,0.4);
+        }
+
+        .result {
+            margin-top: 25px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            background: rgba(0,255,150,0.08);
+            border: 1px solid rgba(0,255,150,0.3);
+        }
+
+        .salary {
+            font-size: 35px;
+            font-weight: bold;
+            color: #00ff9d;
+        }
+
+        .error {
+            margin-top: 25px;
+            padding: 20px;
+            color: #ff7777;
+            background: rgba(255,0,0,0.08);
+            border: 1px solid red;
+            border-radius: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .footer {
+            margin-top: 25px;
+            text-align: center;
+            color: #7385a5;
+            font-size: 12px;
+        }
+
+        @media(max-width: 700px) {
+            .form-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 450px) {
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>💼 AI SALARY PREDICTOR</h1>
+
+    <p class="subtitle">
+        Machine Learning Based Salary Estimation System
+    </p>
+
+    {% if error %}
+    <div class="error">
+        <h3>Prediction Error</h3>
+        <p>{{ error }}</p>
+    </div>
+    {% endif %}
+
+    <form action="/predict" method="POST">
+
+        <div class="form-grid">
+
+            <div>
+                <label>Job Role</label>
+                <select name="job_simp" required>
+                    <option value="data scientist">Data Scientist</option>
+                    <option value="data analyst">Data Analyst</option>
+                    <option value="data engineer">Data Engineer</option>
+                    <option value="machine learning engineer">Machine Learning Engineer</option>
+                    <option value="business analyst">Business Analyst</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Seniority</label>
+                <select name="job_seniority" required>
+                    <option value="junior">Junior</option>
+                    <option value="senior">Senior</option>
+                    <option value="na">Not Specified</option>
+                </select>
+            </div>
+
+            <div>
+                <label>State</label>
+                <select name="State" required>
+                    <option value="CA">California</option>
+                    <option value="NY">New York</option>
+                    <option value="TX">Texas</option>
+                    <option value="MA">Massachusetts</option>
+                    <option value="IL">Illinois</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Company Size</label>
+                <select name="Size" required>
+                    <option value="10000+">10000+</option>
+                    <option value="1001 to 5000">1001 to 5000</option>
+                    <option value="501 to 1000">501 to 1000</option>
+                    <option value="201 to 500">201 to 500</option>
+                    <option value="51 to 200">51 to 200</option>
+                    <option value="1 to 50">1 to 50</option>
+                    <option value="Unknown">Unknown</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Industry</label>
+                <input type="text" name="Industry"
+                       value="IT Services" required>
+            </div>
+
+            <div>
+                <label>Sector</label>
+                <input type="text" name="Sector"
+                       value="Information Technology" required>
+            </div>
+
+            <div>
+                <label>Revenue</label>
+                <select name="Revenue" required>
+                    <option value="Unknown">Unknown</option>
+                    <option value="$1 to $2 billion">$1 to $2 billion</option>
+                    <option value="$10+ billion">$10+ billion</option>
+                    <option value="$100 to $500 million">$100 to $500 million</option>
+                    <option value="Less than $1 million">Less than $1 million</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Type of Ownership</label>
+                <select name="Type of ownership" required>
+                    <option value="Company - Private">Company - Private</option>
+                    <option value="Company - Public">Company - Public</option>
+                    <option value="Nonprofit Organization">Nonprofit Organization</option>
+                    <option value="Government">Government</option>
+                    <option value="Unknown">Unknown</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Company Rating</label>
+                <input type="number" name="Rating"
+                       min="0" max="5" step="0.1"
+                       value="3.5" required>
+            </div>
+
+            <div>
+                <label>Description Length</label>
+                <input type="number" name="desc_len"
+                       min="0" value="1000" required>
+            </div>
+
+            <div>
+                <label>Python Knowledge</label>
+                <select name="Python_yn">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Spark Knowledge</label>
+                <select name="Spark">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+
+            <div>
+                <label>AWS Knowledge</label>
+                <select name="AWS">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Excel Knowledge</label>
+                <select name="Excel">
+                    <option value="1">Yes</option>
+                    <option value="0">No</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Company Founded Year</label>
+                <input type="number" name="Founded"
+                       min="1800" max="2026"
+                       value="2000" required>
+            </div>
+
+        </div>
+
+        <button type="submit" class="predict-btn">
+            🚀 Predict Salary
+        </button>
+
+    </form>
+
+    {% if prediction is not none %}
+    <div class="result">
+        <h2>Estimated Annual Salary</h2>
+
+        <div class="salary">
+            ${{ "%.2f"|format(prediction) }}K
+        </div>
+
+        <p>Predicted salary based on the selected details.</p>
+    </div>
+    {% endif %}
+
+    <div class="footer">
+        AI-ML-051 | Salary Prediction Using Machine Learning
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+Feature,Importance
+cat__State_CA,0.3131885224410121
+cat__State_NY,0.07978421936367251
+cat__State_IL,0.0752542505518684
+cat__job_simp_data scientist,0.0664660270927626
+cat__State_TX,0.06445961840596127
+num__Founded,0.024754392077886662
+num__desc_len,0.024333245010729004
+num__Rating,0.021550772205877613
+num__Python_yn,0.02095203646777147
+cat__Industry_Internet,0.02021461603740513
+cat__Sector_Information Technology,0.019150728924417625
+cat__job_simp_other,0.016970507802372994
+cat__State_FL,0.015240210718400614
+cat__State_PA,0.011163238993136475
+cat__State_OH,0.01023009906809576
+cat__Type of ownership_Company - Public,0.009686125233191402
+cat__State_AZ,0.008066471128890829
+cat__job_simp_data engineer,0.007999055480072995
+cat__Industry_Computer Hardware & Software,0.007505337631082549
+cat__Size_5001 to 10000 employees,0.007154311601486473
+cat__Industry_Unknown,0.0057597088745925135
+cat__State_NJ,0.005606228653110633
+cat__Revenue_$2 to $5 billion (USD),0.005472144915157837
+cat__Revenue_Unknown,0.005318571295246913
+cat__job_simp_data analyst,0.005025836787116731
+cat__Revenue_$5 to $10 billion (USD),0.005024176389745389
+cat__Industry_IT Services,0.004870480389212662
+num__Excel,0.004830467881606074
+cat__Industry_Health Care Services & Hospitals,0.0046480067213499066
+cat__Industry_Financial Transaction Processing,0.004492437815556112
+cat__Revenue_$25 to $50 million (USD),0.004321089089409583
+cat__Industry_Colleges & Universities,0.004043134919251396
+num__Spark,0.003881536399815105
+cat__Industry_Advertising & Marketing,0.003871349527678775
+num__AWS,0.0034747146628959077
+cat__Revenue_$10+ billion (USD),0.0033802342168037665
+cat__Industry_Transportation Equipment Manufacturing,0.00309456295775747
+cat__Industry_Investment Banking & Asset Management,0.0030344509810621427
+cat__job_seniority_Mid-Level,0.003001780671810491
+cat__Industry_Consulting,0.002915122918516659
+cat__Size_10000+ employees,0.0028294753959323456
+"cat__Industry_Health, Beauty, & Fitness",0.002825153981560032
+cat__Industry_TV Broadcast & Cable Networks,0.0028042692531037184
+cat__Size_201 to 500 employees,0.002698822900551876
+cat__Sector_Government,0.0025179296799943958
+cat__Size_51 to 200 employees,0.0024940181820631044
+cat__Size_Unknown,0.0024827675886449807
+cat__Type of ownership_College / University,0.002387995151150325
+cat__Sector_Business Services,0.002360110479797788
+cat__Industry_Oil & Gas Services,0.0022529269891341285
+cat__Revenue_$5 to $10 million (USD),0.0021869246719906543
+cat__Industry_Energy,0.0021185184628443377
+cat__Industry_Video Games,0.002085712847818095
+cat__Industry_Biotech & Pharmaceuticals,0.002085143457194355
+"cat__Sector_Oil, Gas, Energy & Utilities",0.00197134077836796
+cat__Type of ownership_Company - Private,0.0019517801629524482
+cat__Revenue_$50 to $100 million (USD),0.0018711463027551555
+cat__job_seniority_Manager,0.0017680793482818275
+cat__Revenue_$100 to $500 million (USD),0.0017398158054692235
+cat__Industry_Telecommunications Services,0.0016616419804737976
+cat__Revenue_$10 to $25 million (USD),0.0016434709361186242
+cat__Type of ownership_Subsidiary or Business Segment,0.0016325123663625352
+cat__Industry_Accounting,0.0016178027285942988
+cat__Industry_Brokerage Services,0.001494543540306538
+cat__Industry_Publishing,0.0014939476375189053
+cat__Size_1001 to 5000 employees,0.001423725298876819
+cat__Sector_Health Care,0.0013934354121118064
+cat__Sector_Finance,0.0013729308648261747
+cat__Size_1 to 50 employees,0.0013651115993603019
+cat__Industry_Food & Beverage Manufacturing,0.0013593388037994696
+cat__Industry_Construction,0.0012878956602929256
+cat__Sector_Media,0.0012479372829990005
+cat__Sector_Telecommunications,0.0012172370896751776
+cat__Industry_Banks & Credit Unions,0.0012059840801820884
+cat__Industry_Research & Development,0.0011968706013528356
+"cat__Industry_Department, Clothing, & Shoe Stores",0.0011841645596104996
+cat__Type of ownership_Government,0.0011781349200945858
+cat__Sector_Insurance,0.0011715686249637147
+cat__Industry_Enterprise Software & Network Solutions,0.0011597871456477244
+cat__Sector_Agriculture & Forestry,0.0011210882436856033
+cat__Type of ownership_Nonprofit Organization,0.001077894175942784
+cat__State_DE,0.0010774996871650336
+cat__Sector_Education,0.001010095740973638
+cat__Industry_Federal Agencies,0.0009991950495455
+cat__Sector_Biotech & Pharmaceuticals,0.0009724768157425069
+cat__Industry_Staffing & Outsourcing,0.0009207650418879763
+cat__Type of ownership_Private Practice / Firm,0.000859068726824098
+cat__Sector_Transportation & Logistics,0.0008162477068691307
+cat__Industry_Insurance Carriers,0.0007903260174658532
+cat__Type of ownership_Contract,0.0007567846529460366
+cat__Sector_Retail,0.0007539983182473531
+cat__Industry_Lending,0.000745284609753588
+cat__Industry_Electrical & Electronic Manufacturing,0.0006794129010961342
+"cat__Sector_Arts, Entertainment & Recreation",0.0006681209595832339
+cat__Size_501 to 1000 employees,0.0006523538597399602
+cat__job_seniority_Senior,0.000537080533184954
+cat__Sector_Unknown,0.0005331976214592696
+cat__Industry_Other Retail Stores,0.0005066638773816733
+cat__job_seniority_Lead,0.0004360437756072145
+cat__Sector_Accounting & Legal,0.00039091706038724144
+cat__Revenue_Less than $1 million (USD),0.0003844338613476727
+cat__Type of ownership_Hospital,0.00038182664738679943
+cat__Industry_Logistics & Supply Chain,0.0003794494698082612
+"cat__Sector_Construction, Repair & Maintenance",0.00029558833692595247
+cat__Industry_State & Regional Agencies,0.0002944369640560008
+cat__Industry_Financial Analytics & Research,0.00025485353715720097
+cat__Sector_Manufacturing,0.0001860854276035859
+cat__Revenue_$1 to $5 million (USD),0.0001858938793462132
+cat__Sector_Non-Profit,0.00016402469864893542
+cat__Industry_Aerospace & Defense,0.00015532583241689268
+cat__Revenue_$1 to $2 billion (USD),4.566450424494401e-05
+cat__Revenue_$500 million to $1 billion (USD),3.810658900357144e-05
+cat__job_seniority_Junior,0.0
+cat__State_United Kingdom,0.0
+cat__Industry_Automotive Parts & Accessories Stores,0.0
+cat__Industry_Casual Restaurants,0.0
+cat__Industry_Chemical Manufacturing,0.0
+cat__Industry_Building & Personnel Services,0.0
+"cat__Industry_Cable, Internet & Telephone Providers",0.0
+cat__Industry_Architectural & Engineering Services,0.0
+cat__Industry_Audiovisual,0.0
+cat__Industry_Auto Repair & Maintenance,0.0
+cat__Industry_Security Services,0.0
+cat__Industry_Stock Exchanges,0.0
+cat__Industry_Social Assistance,0.0
+cat__Industry_Sporting Goods Stores,0.0
+cat__Industry_Sports & Recreation,0.0
+cat__Industry_Shipping,0.0
+cat__Industry_Religious Organizations,0.0
+cat__Industry_Oil & Gas Exploration & Production,0.0
+cat__Industry_News Outlet,0.0
+cat__Industry_K-12 Education,0.0
+cat__Industry_Metals Brokers,0.0
+cat__Industry_Legal,0.0
+cat__Industry_Membership Organizations,0.0
+cat__Industry_Consumer Product Rental,0.0
+cat__Industry_Consumer Products Manufacturing,0.0
+cat__Industry_Food Production,0.0
+cat__Industry_Food & Beverage Stores,0.0
+cat__Industry_Grocery Stores & Supermarkets,0.0
+cat__Industry_Gas Stations,0.0
+cat__Industry_Gambling,0.0
+cat__Industry_Health Care Products Manufacturing,0.0
+cat__Industry_Health Fundraising Organizations,0.0
+cat__Industry_Home Furniture & Housewares Stores,0.0
+cat__Industry_Industrial Manufacturing,0.0
+cat__Industry_Insurance Agencies & Brokerages,0.0
+cat__Industry_Consumer Electronics & Appliances Stores,0.0
+cat__Industry_Cruise Ships,0.0
+cat__Industry_Convenience Stores & Truck Stops,0.0
+cat__Industry_Fast-Food & Quick-Service Restaurants,0.0
+cat__Industry_Education Training Services,0.0
+cat__Industry_Express Delivery Services,0.0
+cat__Industry_Farm Support Services,0.0
+cat__Industry_Self-Storage Services,0.0
+cat__Industry_Pet & Pet Supplies Stores,0.0
+cat__Industry_Radio,0.0
+cat__Industry_Real Estate,0.0
+cat__Industry_Motion Picture Production & Distribution,0.0
+"cat__Industry_Museums, Zoos & Amusement Parks",0.0
+cat__Industry_Municipal Governments,0.0
+cat__Industry_Trucking,0.0
+cat__Industry_Truck Rental & Leasing,0.0
+"cat__Sector_Restaurants, Bars & Food Services",0.0
+cat__Sector_Real Estate,0.0
+cat__Sector_Mining & Metals,0.0
+cat__Sector_Consumer Services,0.0
+cat__Industry_Transportation Management,0.0
+cat__Industry_Venture Capital & Private Equity,0.0
+cat__Industry_Wholesale,0.0
+cat__Sector_Aerospace & Defense,0.0
+cat__Industry_Vehicle Dealers,0.0
+cat__Industry_Utilities,0.0
+cat__Sector_Travel & Tourism,0.0
+cat__Type of ownership_Franchise,0.0
+cat__Type of ownership_Other Organization,0.0
+cat__Type of ownership_School / School District,0.0
+cat__Type of ownership_Self-employed,0.0
+cat__Type of ownership_Unknown,0.0
